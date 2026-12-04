@@ -1,29 +1,24 @@
 [
     {
         "position": "Desenvolvedor Full Stack",
-        "company": "Closer Consulting",
+        "company": "Sword Group",
         "companyCountry": "pt",
-        "dateBegin": "Setembro 2025",
+        "dateBegin": "Abril 2026",
         "dateEnd": "Presente",
         "activities": [
-            "Implementeção de arquitetura hexagonal no Spring boot promovendo um código moldar e de fácil manutenção",
-            "Desenvolvimento de Pipelines CI/CD, automatizando o processo de entrega de software e reduzindo o tempo de entrega no mercado",
-            "Criação de Soluções em angular para aplicações servidor, aprimorando interface de usuário e experiencia",
-            "Provisão e gerenciamento de recursos AWS (RDS, Paramenter Store, Secret Manager), garantindo segurança e infraestrutura escalável",
-            "Atualização de microsserviços do Java 17 para o Java 21, melhorando performace e segurança"
+            "Backend Modular com APIs Rest em Spring Boot, promovendo escalabilidade e manutenção eficiente",
+            "Frontend com Angular Material, garantindo interfaces responsivas e experiência de usuário aprimorada",
+            "Provisionamento e gerenciamento de Recursos AWS (S3, SQS, SNS e DynamoDB)"
         ],
         "stacks": [
             "Spring Boot",
-            "Hexagonal Architecture",
-            "Angular",
-            "Argos CD",
-            "Docker",
-            "PostgreSQL",
-            "Git Corp",
-            "Scrum",
-            "Mockito",
+            "Spring Security",
+            "Spring Data",
             "Junit",
-            "AWS "
+            "RxJS",
+            "Angular",
+            "Docker",
+            "Gradle"
         ]
     },
     {
@@ -31,7 +26,7 @@
         "company": "Wafx Portugal",
         "companyCountry": "pt",
         "dateBegin": "Setembro 2022",
-        "dateEnd": "Agosto 2025",
+        "dateEnd": "Março 2026",
         "activities": [
             "Incorporei APIs de terceiros ao aplicativo web para troca de dados e atualizações em tempo real",
             "Utilizei frameworks Java como Spring, Hibernate e Angular",
